@@ -1,22 +1,46 @@
 # Sales Data Analysis Project
 
 ## Project Overview
-This project focuses on analysing sales data to identify sales trends, top-performing products, and business performance.
+This project analyzes sales data using Excel, MySQL, and Power BI to identify sales trends, product performance, and regional performance.
 
-## Objectives
-- Analyse total sales and revenue.
-- Identify top-selling products.
-- Compare sales across regions.
-- Find monthly sales trends.
-- Generate useful business insights.
+## Tools & Technologies
+- Microsoft Excel – Data organization and analysis
+- MySQL – SQL queries and data analysis
+- Power BI – Interactive dashboard and visualizations
 
-## Tools Used
-- Microsoft Excel
-- SQL
-- Power BI
+## Dataset
+The dataset contains 10 sales records with the following columns:
+- Order ID
+- Order Date
+- Product
+- Category
+- Region
+- Quantity
+- Unit Price
+- Sales
 
-## Project Status
-In Progress
+## Key Business Insights
+- **Total Sales:** ₹279,900
+- **Total Orders:** 10
+- **Average Sales:** ₹27,990
+- **Highest Sale:** ₹100,000
+- **Lowest Sale:** ₹2,500
+- **Top-Selling Product:** Laptop (₹200,000)
+- **Top-Performing Region:** North (₹155,000)
 
-## Author
-Shubham Maurya
+## Power BI Dashboard
+The dashboard includes:
+- Total Sales
+- Total Orders
+- Product-wise Sales Analysis
+- Region-wise Sales Analysis
+- Monthly Sales Trend Analysis
+- Region slicer for interactive filtering
+
+## Project Files
+- `sales_data.xlsx` – Sales dataset and Excel analysis
+- `sales_analysis_queries.sql` – SQL analysis queries
+- `Sales_Data_Analysis.pbix` – Power BI dashboard
+
+## Project Objective
+The objective of this project is to practice data cleaning, data analysis, SQL querying, and dashboard creation to develop practical Data Analyst skills.
