@@ -18,11 +18,11 @@ Online-Retail-Sales-Analysis/
 ├── 03_product_analysis.sql
 ├── 04_customer_analysis.sql
 ├── 05_market_analysis.sql
-├── sales_analysis_queries.sql
-├── sales_data.xlsx
 ├── Online_Retail_Sales_Analysis.pbix
+├── README.md
 ├── Sales_Data_Analysis.pbix
-└── README.md
+├── sales_analysis_queries.sql
+└── sales_data.xlsx
 ```
 
 ## Analysis Areas
