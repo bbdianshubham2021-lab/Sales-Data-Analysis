@@ -1,3 +1,11 @@
+/*
+Project Name: Online Retail Sales Analysis
+File: sales_analysis_queries.sql
+Purpose: Sales, revenue, customer and market analysis.
+*/
+
+USE online_retail_analysis;
+
 -- 1. Create a cleaned view for physical product sales
 CREATE OR REPLACE VIEW physical_product_sales AS
 SELECT *
