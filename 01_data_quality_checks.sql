@@ -72,7 +72,8 @@ WHERE InvoiceDate IS NULL
 SELECT
     COUNT(*) AS Invalid_Price_Records
 FROM online_retail
-WHERE UnitPrice <= 0;
+WHERE UnitPrice IS NULL
+   OR UnitPrice <= 0;
 
 -- 9. Check negative quantities
 SELECT
