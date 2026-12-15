@@ -1,110 +1,62 @@
-
 # Online Retail Sales Analysis
 
 ## Project Overview
-This project analyzes an online retail dataset using MySQL and Microsoft Excel to identify sales trends, product performance, customer purchasing behaviour, and market performance.
+This project analyzes online retail transaction data using **SQL, Excel, and Power BI** to identify sales trends, customer purchasing behaviour, product performance, and market insights.
 
-## Project Objectives
-- Analyze overall sales and revenue.
-- Identify top-performing products.
-- Understand customer purchasing behaviour.
-- Measure repeat customer rates.
-- Analyze domestic and international markets.
-- Perform ABC product classification.
-- Identify monthly sales and revenue trends.
-- Perform data quality checks.
+## Tools & Technologies
+- **MySQL** – Data cleaning, transformation, and analysis
+- **Microsoft Excel** – Data review and validation
+- **Power BI** – Interactive sales dashboards
+- **SQL** – Business analysis and reporting
 
-## Tools and Technologies
-- MySQL 8.0
-- Microsoft Excel
-- SQL
-- GitHub
-
-## Dataset
-The project uses the Online Retail dataset containing transaction-level information, including:
-
-- Invoice Number
-- Stock Code
-- Product Description
-- Quantity
-- Invoice Date
-- Unit Price
-- Customer ID
-- Country
-
-## Project Structure
-
+## Repository Structure
 ```text
-Online_Retail_Sales_Analysis/
+Online-Retail-Sales-Analysis/
 │
 ├── 01_data_quality_checks.sql
 ├── 02_sales_analysis.sql
 ├── 03_product_analysis.sql
 ├── 04_customer_analysis.sql
 ├── 05_market_analysis.sql
+├── sales_analysis_queries.sql
+├── sales_data.xlsx
+├── Online_Retail_Sales_Analysis.pbix
+├── Sales_Data_Analysis.pbix
 └── README.md
 ```
 
-## SQL Analysis
-
-### 1. Data Quality Checks
-- Total records
-- Missing values
-- Duplicate records
-- Invalid prices
-- Negative quantities
-- Invoice date validation
-
-### 2. Sales Analysis
-- Overall sales summary
-- Monthly sales trends
-- Country-wise revenue
-- Top 10 products
-- Top 10 customers
-- Repeat purchase analysis
-- Month-over-month revenue growth
-
-### 3. Product Analysis
-- Product-wise revenue
-- Top products by quantity
-- Revenue contribution
-- ABC classification
-- Monthly product performance
-- Product performance by country
-
-### 4. Customer Analysis
-- Customer revenue
-- Repeat and one-time customers
-- Average order value
-- Monthly customer activity
-- Purchase frequency
-- Customer revenue contribution
-
-### 5. Market Analysis
-- Country-wise sales
-- Domestic vs international sales
-- Revenue contribution
-- Average order value
-- International market performance
-- Repeat customers by market
+## Analysis Areas
+1. **Data Quality:** Identifying cancelled transactions, invalid quantities, invalid prices, and missing customer information.
+2. **Sales Analysis:** Revenue trends, monthly performance, and market comparisons.
+3. **Product Analysis:** Product revenue, quantity sold, and ABC product classification.
+4. **Customer Analysis:** Customer purchasing patterns and repeat purchases.
+5. **Market Analysis:** Country-wise sales and international revenue contribution.
+6. **Power BI Dashboards:** Visual reporting of retail sales insights.
 
 ## Key Findings
+- Raw dataset revenue: **9,726,006.95**
+- Valid positive-sales revenue before product exclusions: **10,642,110.80**
+- Physical product revenue after exclusions: **10,247,219.32**
+- Unique physical products analyzed: **3,798**
+- ABC product classification:
+  - A: 816 products
+  - B: 965 products
+  - C: 2,017 products
 
-- Total raw dataset revenue: 9,726,006.95
-- Valid positive sales revenue before product exclusions: 10,642,110.80
-- Physical product revenue: 10,247,219.32
-- Unique physical products: 3,798
-- ABC classification:
-  - Category A: 816 products
-  - Category B: 965 products
-  - Category C: 2,017 products
+*Note: Revenue figures use different filtering rules. Refer to the SQL scripts for the exact calculations.*
 
-## Important Data Notes
-- Cancelled transactions and non-positive sales quantities/prices are excluded from the physical product sales analysis.
-- Non-product transactions such as postage, fees, and gift vouchers are excluded from the physical product view.
-- Customer analysis excludes missing and invalid customer IDs.
-- The original dataset is retained separately from the cleaned analysis view.
-- CSV import warnings were observed and require further validation before treating every imported field as fully reliable.
+## Data Cleaning
+- Reviewed cancelled transactions.
+- Excluded non-positive quantities and prices from physical product sales.
+- Excluded non-product transactions from physical product analysis.
+- Excluded records with invalid customer IDs from relevant customer analysis.
+- Reviewed data-import warnings and data quality issues.
 
-## Project Status
-SQL analysis scripts and project documentation have been prepared. Further validation and dashboard development are planned.
+## How to Use
+1. Download the Excel dataset.
+2. Import the data into MySQL.
+3. Run the SQL scripts in numerical order.
+4. Open the Power BI `.pbix` files using Power BI Desktop.
+
+## Project Objective
+The objective is to demonstrate practical skills in SQL querying, data cleaning, business analysis, Excel, and Power BI dashboard development.
